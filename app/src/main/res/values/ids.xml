@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <item type="id" name="chessView" />
+  <item type="id" name="difficultySpinner" />
+  <item type="id" name="movesScroll" />
+  <item type="id" name="movesText" />
+  <item type="id" name="newGameButton" />
+  <item type="id" name="saveButton" />
+  <item type="id" name="statusText" />
+  <item type="id" name="topBar" />
+  <item type="id" name="undoButton" />
+</resources>

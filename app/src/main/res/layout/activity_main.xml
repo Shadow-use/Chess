@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="#ff1e1e1e" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/topBar" android:padding="12.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <Spinner android:id="@id/difficultySpinner" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" />
+        <Button android:id="@id/newGameButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Нова гра" />
+        <Button android:id="@id/undoButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Назад" />
+    </LinearLayout>
+    <TextView android:textSize="16.0sp" android:textColor="#ffffffff" android:gravity="center" android:id="@id/statusText" android:padding="8.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="Хід білих" />
+    <ScrollView android:id="@id/movesScroll" android:background="#ff2a2a2a" android:padding="4.0dip" android:layout_width="fill_parent" android:layout_height="72.0dip">
+        <TextView android:textSize="14.0sp" android:textColor="#ffcfcfcf" android:id="@id/movesText" android:padding="6.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:fontFamily="monospace" />
+    </ScrollView>
+    <com.example.chess.ui.ChessView android:id="@id/chessView" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0" />
+    <Button android:id="@id/saveButton" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="Зберегти партію (PGN)" />
+</LinearLayout>
